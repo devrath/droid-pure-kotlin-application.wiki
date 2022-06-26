@@ -22,3 +22,14 @@
 * It is the middle layer 
 * It contains the use case classes that contain logic for individual functions.
 * Models are something that hold data
+
+## Presentation Layer
+
+<p align="left">
+<a><img src="https://github.com/devrath/droid-compose-clean-architecture/blob/main/assets/presentation_layer.png"></a>
+</p>
+
+* It is the outermost layer
+* It contains the platform specific classes like `activities`,`fragments`
+* It also contains `view-models`, unlike earlier where they used to contain the business logic that resulted in a god like class, now the `view-model` communicates to each individual `use-cases` and finally map the result to the UI state
+
