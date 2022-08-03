@@ -7,7 +7,7 @@
 | [_**`Layers described from clean architecture`**_](https://proandroiddev.com/clean-architecture-data-flow-dependency-rule-615ffdd79e29) |
 | [_**`Mock factory for Android testing in multi-module system`**_](https://treatwell.engineering/mock-factory-for-android-testing-in-multi-module-system-7654f45808be) |
 | [_**`Stop Repeating Yourself: Sharing Test Code Across Android Modules`**_](http://michaelevans.org/blog/2019/09/21/stop-repeating-yourself-sharing-test-code-across-android-modules/) |
-| [_**`Testing`**_](https://developer.android.com/kotlin/flow/test) |
+| [_**`Testing the flow`**_](https://developer.android.com/kotlin/flow/test) |
 
 
 
