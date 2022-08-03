@@ -8,6 +8,9 @@
 | [_**`Mock factory for Android testing in multi-module system`**_](https://treatwell.engineering/mock-factory-for-android-testing-in-multi-module-system-7654f45808be) |
 | [_**`Stop Repeating Yourself: Sharing Test Code Across Android Modules`**_](http://michaelevans.org/blog/2019/09/21/stop-repeating-yourself-sharing-test-code-across-android-modules/) |
 | [_**`Testing the flow`**_](https://developer.android.com/kotlin/flow/test) |
+| [_**`Copying data objects using copy function`**_](https://stackoverflow.com/questions/60740222/android-data-class-unit-test) |
+
+
 
 
 
