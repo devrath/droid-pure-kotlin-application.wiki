@@ -9,7 +9,8 @@
 | [_**`Stop Repeating Yourself: Sharing Test Code Across Android Modules`**_](http://michaelevans.org/blog/2019/09/21/stop-repeating-yourself-sharing-test-code-across-android-modules/) |
 | [_**`Testing the flow`**_](https://developer.android.com/kotlin/flow/test) |
 | [_**`Copying data objects using copy function`**_](https://stackoverflow.com/questions/60740222/android-data-class-unit-test) |
-
+| [_**`Testing firebase with unit test`**_](https://proandroiddev.com/unit-test-a-viewmodel-logic-with-cloud-firestore-operations-6f6325bed61d
+) |
 
 
 
