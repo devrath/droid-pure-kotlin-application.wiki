@@ -11,7 +11,7 @@
 | [_**`Copying data objects using copy function`**_](https://stackoverflow.com/questions/60740222/android-data-class-unit-test) |
 | [_**`Testing the firebase`**_](https://proandroiddev.com/unit-test-a-viewmodel-logic-with-cloud-firestore-operations-6f6325bed61d) |
 | [_**`Using Mockk`**_](https://blog.kotlin-academy.com/mocking-is-not-rocket-science-mockk-advanced-features-42277e5983b5#4167) |
-
+| [_**`Using Jacoco`**_](https://thsaravana.github.io/blog/jacoco-single-coverage-for-multi-module/) |
 
 
 
